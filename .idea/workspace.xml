@@ -5,28 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ba517dbd-2a18-4309-857c-72db2bfedc6f" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/MarsCodeWorkspaceAppSettings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/traffic-qa-api.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/docker-compose.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/logs_milvus.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/milvus.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/restart_milvus.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/start_milvus.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker/stop_milvus.bat" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/build_knowledge_base.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/check_quality.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/check_setup.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/doc_converter_helper.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/generate_training_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/test_retrieval.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -306,5 +285,8 @@
       <updated>1767624730649</updated>
     </task>
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_NEW_TODO" value="false" />
   </component>
 </project>
