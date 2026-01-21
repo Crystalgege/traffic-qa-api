@@ -1,0 +1,41 @@
+
+# 环境变量
+.env
+config/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# 数据文件
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# 模型文件
+models/*
+!models/.gitkeep
+
+# 日志
+logs/
+*.log
+
+# Docker 数据卷
+docker/volumes/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 缓存
+cache/
+.cache/
